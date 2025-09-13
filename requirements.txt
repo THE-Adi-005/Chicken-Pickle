@@ -1,0 +1,18 @@
+fastapi
+ uvicorn[standard]
+ python-multipart
+ pydantic
+ sqlmodel
+ sentence-transformers
+ faiss-cpu
+ numpy
+ scipy
+ pillow
+ opencv-python-headless
+ pdfminer.six
+ pymupdf
+ imagehash
+ open_clip_torch
+ torch
+ datasketch
+ networkx

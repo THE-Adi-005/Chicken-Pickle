@@ -1,0 +1,65 @@
+{
+  "seq": 18,
+  "docs": [
+    {
+      "id": 3,
+      "name": "22AIE304 Deep Learning CDP(25-26).pdf",
+      "about": {
+        "pct_text": 0.047504169644984516,
+        "pct_img": 0.0,
+        "pct_diag": 0.9517512508934953,
+        "pct_code": 0.0007445794615201334
+      }
+    },
+    {
+      "id": 4,
+      "name": "PR 25-26 CDP.pdf",
+      "about": {
+        "pct_text": 0.07830394715815267,
+        "pct_img": 0.0,
+        "pct_diag": 0.9211101049379428,
+        "pct_code": 0.0005859479039045437
+      }
+    },
+    {
+      "id": 8,
+      "name": "Content-Based_Image_Retrieval_A_Survey_on_Local_and_Global_Features_Selection_Extraction_Representatio.pdf",
+      "about": {
+        "pct_text": 0.963943174442922,
+        "pct_img": 0.0,
+        "pct_diag": 0.025960914401096127,
+        "pct_code": 0.010095911155981827
+      }
+    },
+    {
+      "id": 10,
+      "name": "Mohitha_Resume-1.pdf",
+      "about": {
+        "pct_text": 0.8461538461538461,
+        "pct_img": 0.0,
+        "pct_diag": 0.15384615384615385,
+        "pct_code": 0.0
+      }
+    },
+    {
+      "id": 14,
+      "name": "doc7.pdf",
+      "about": {
+        "pct_text": 0.0,
+        "pct_img": 0.0,
+        "pct_diag": 0.0,
+        "pct_code": 0.0
+      }
+    },
+    {
+      "id": 18,
+      "name": "1-s2.0-S1746809423001702-main.pdf",
+      "about": {
+        "pct_text": 0.8570338336301195,
+        "pct_img": 0.0,
+        "pct_diag": 0.1251589926227423,
+        "pct_code": 0.01780717374713813
+      }
+    }
+  ]
+}
